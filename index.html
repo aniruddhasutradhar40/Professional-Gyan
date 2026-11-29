@@ -1907,6 +1907,54 @@
     @media (max-width: 600px) {
       .review-card { padding: 10px; }
     }
+  
+    /* ==================================================================
+   MOBILE OVERFLOW FIX — stops stat cards / wide content from stretching the
+   layout viewport (which made Contact box, footer & nav look shifted on phones)
+   ================================================================== */
+    html {
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    .stats-grid > .stat-card {
+      min-width: 0;
+    }
+
+    .stat-number,
+    .stat-label,
+    .stat-desc {
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 980px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .stat-card {
+        padding: 24px 12px;
+      }
+
+      .stat-number {
+        font-size: clamp(20px, 6.4vw, 26px);
+      }
+
+      .stat-number.stat-text {
+        font-size: clamp(16px, 4.6vw, 19px);
+      }
+
+      .stat-label {
+        font-size: 13px;
+      }
+    }
   </style>
   <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QVEV1VGYGQ"></script>
@@ -2045,6 +2093,9 @@
           <div class="review-card">
             <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpzqTO__rZLwTn8b6lJip6sQ5An02i-eG5Tk_BoPe64EqFwiKN4sSLuHexqXqe8AVPVSNyTgd7_cKc0VLVfCVbfV6ddBdkU1N2Q3afo15bRylfVjBsHV9A0_ZdFJv1MYiFGkVM5RXDphBXcKKSo09jkMdbedx5K7NqypUSkG5vN4JnTGtP-0SJD0521j0m/s963/WhatsApp%20Image%202026-11-23%20at%204.52.53%20PM.jpeg" alt="Client review for Professional Gyan" loading="lazy">
           </div>
+          <div class="review-card">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6avnew7W7zLrZP5nVioVQuq31F122QG24KXovOGBrGykA_jG2xUYAKF7P1oUEDr3huo-_vBz13_ebOBuFd0-HxJMEFkRdTKr_5QsGs6vjcUIfJC5g4qkaMQIElaT9m1R89YlGakCopJ0XJ1vxrZhLDfzvPtzdASZ37E8qxOl8RqNAbdz7k-13pegdVor8/s613/WhatsApp%20Image%202026-11-29%20at%205.30.23%20AM.jpeg" alt="Client review for Professional Gyan" loading="lazy">
+          </div>
           <div class="review-card" aria-hidden="true">
             <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEii6QNaINg_LPH6Oy8dhj4Ed308vF63HhcqVK1ayzdwK6I_9xJNI8jv1X8O425_DBjvgjH-BZpPjZe8_TPzayWaIYK2sdVBw2AYVIoKW-Douv83wg5dwlmTHlLPomyuhbCVPrMxc8pFrg9DnG72POdcdmCfhRB8u6XDKnpxafOo2Y2_aeSLkIURkHaAfTm6/s720/WhatsApp%20Image%202026-11-05%20at%2010.23.59%20PM.jpeg" alt="Client review for Professional Gyan" loading="lazy">
           </div>
@@ -2062,6 +2113,9 @@
           </div>
                   <div class="review-card" aria-hidden="true">
             <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpzqTO__rZLwTn8b6lJip6sQ5An02i-eG5Tk_BoPe64EqFwiKN4sSLuHexqXqe8AVPVSNyTgd7_cKc0VLVfCVbfV6ddBdkU1N2Q3afo15bRylfVjBsHV9A0_ZdFJv1MYiFGkVM5RXDphBXcKKSo09jkMdbedx5K7NqypUSkG5vN4JnTGtP-0SJD0521j0m/s963/WhatsApp%20Image%202026-11-23%20at%204.52.53%20PM.jpeg" alt="Client review for Professional Gyan" loading="lazy">
+          </div>
+          <div class="review-card" aria-hidden="true">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6avnew7W7zLrZP5nVioVQuq31F122QG24KXovOGBrGykA_jG2xUYAKF7P1oUEDr3huo-_vBz13_ebOBuFd0-HxJMEFkRdTKr_5QsGs6vjcUIfJC5g4qkaMQIElaT9m1R89YlGakCopJ0XJ1vxrZhLDfzvPtzdASZ37E8qxOl8RqNAbdz7k-13pegdVor8/s613/WhatsApp%20Image%202026-11-29%20at%205.30.23%20AM.jpeg" alt="Client review for Professional Gyan" loading="lazy">
           </div>
 </div>
       </div>
